@@ -3,7 +3,7 @@
   "name": "Root Memory Hub",
   "status": "developing",
   "created": "2026-09-04T00:00:00.000Z",
-  "updated": "2026-12-12T22:27:50.009Z",
+  "updated": "2026-12-14T19:28:56.986Z",
   "projects": {
     "p1Oldcomp": {
       "path": "E:\\P0\\p1Oldcomp",
@@ -280,6 +280,18 @@
       "project": "live4ever-belt",
       "action": "remember",
       "text": "docs/e2e/ reference set created 2026-12-12 (cli-reference, core-internals, mcp-integration, tool-reference, dashboard-and-data, runbook + index); audit drift fixed at source: manifest test counts now point at STATUS.md, round-robin port-resolution note added, DASHBOARD /api/start logPath, CLAUDE.md wording (verify-pass nuance, doctor exits 1 while tools run, belt json scope, call --start 90s / open ~2min, P0 mirror needs E:/P0/memory.json with activityLog)"
+    },
+    {
+      "timestamp": "2026-12-14T19:14:40.452Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "coin-flip idea-mxijdagz closed as noted after attempt 6 failed the same way as 3-5: builder 422 sovereign-gate rejects local model blueprint (priority enum casing). Belt pipeline behaved correctly; builder/local-LLM flakiness, not a belt bug."
+    },
+    {
+      "timestamp": "2026-12-14T19:28:56.986Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "loose-ends pass 2026-12-14: runtime.json lock landed (withFileLock shared with ideas lock, 83/83 tests); drive-app-builder uncommitted work committed (ec4168b,b1cf217); foundry-player + E:\\P0 now under git; coin-flip closed noted; 7/7 tool suites green; docs/e2e line refs re-synced."
     }
   ]
 }
