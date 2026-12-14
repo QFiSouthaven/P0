@@ -1,0 +1,23 @@
+{
+  "id": "p2Oldcomp",
+  "name": "Project 2 - Oldcomp",
+  "status": "start",
+  "created": "2026-09-04T00:00:00.000Z",
+  "updated": "2026-09-04T00:00:00.000Z",
+
+  "blueprint": {
+    "layers": [],
+    "conventions": {},
+    "rules": null
+  },
+
+  "issues": [],
+  "agents": [],
+  "snapshots": [],
+  "checksums": {},
+  "dependencies": {
+    "graph": {},
+    "circularDeps": [],
+    "lastAnalysis": null
+  }
+}

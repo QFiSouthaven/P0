@@ -1,0 +1,30 @@
+{
+  "layers": {
+    "api": {
+      "depth": 1,
+      "allowedImports": ["services", "components"],
+      "forbiddenImports": ["api"]
+    },
+    "services": {
+      "depth": 2,
+      "allowedImports": ["services"],
+      "forbiddenImports": ["api", "components"]
+    },
+    "components": {
+      "depth": 3,
+      "allowedImports": ["services", "api"],
+      "forbiddenImports": []
+    },
+    "tests": {
+      "depth": 0,
+      "allowedImports": ["api", "services", "components"],
+      "forbiddenImports": []
+    }
+  },
+  "conventions": {
+    "eachRouteMustExportRouter": true,
+    "eachServiceMustExportFunctionOrObject": true,
+    "noDirectDbInApi": true,
+    "eachModuleMustHaveExports": true
+  }
+}

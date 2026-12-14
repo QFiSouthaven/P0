@@ -1,0 +1,8 @@
+# transient/OS junk
+*.tmp
+~$*
+Thumbs.db
+Desktop.ini
+
+# lock artifacts
+*.lock/

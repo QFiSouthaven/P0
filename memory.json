@@ -1,0 +1,285 @@
+{
+  "id": "P0",
+  "name": "Root Memory Hub",
+  "status": "developing",
+  "created": "2026-09-04T00:00:00.000Z",
+  "updated": "2026-12-12T22:27:50.009Z",
+  "projects": {
+    "p1Oldcomp": {
+      "path": "E:\\P0\\p1Oldcomp",
+      "memoryPath": "E:\\P0\\p1Oldcomp\\memory\\memory.json",
+      "status": "reference",
+      "lastSync": "2026-09-04T12:00:00.000Z",
+      "agentCount": 1
+    },
+    "p2Oldcomp": {
+      "path": "E:\\P0\\p2Oldcomp",
+      "memoryPath": "E:\\P0\\p2Oldcomp\\memory\\memory.json",
+      "status": "start",
+      "lastSync": null,
+      "agentCount": 0
+    },
+    "p3Newcomp": {
+      "path": "E:\\P0\\p3Newcomp",
+      "memoryPath": "E:\\P0\\p3Newcomp\\memory\\memory.json",
+      "status": "start",
+      "lastSync": "2026-09-04T13:00:00.000Z",
+      "agentCount": 0,
+      "autoInitialized": true
+    }
+  },
+  "crossProjectDeps": [],
+  "globalState": {
+    "activeAgents": [],
+    "pendingReviews": [],
+    "completedMerges": []
+  },
+  "activityLog": [
+    {
+      "timestamp": "2026-09-04T12:00:00.000Z",
+      "project": "p1Oldcomp",
+      "action": "synthesis_run",
+      "verdict": "MERGE_APPROVED_WITH_MODIFICATIONS"
+    },
+    {
+      "timestamp": "2026-09-04T13:00:00.000Z",
+      "project": "p3Newcomp",
+      "action": "auto_init",
+      "path": "E:\\P0\\p3Newcomp"
+    },
+    {
+      "timestamp": "2026-12-10T03:38:07.662Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "Belt boot: 8 tools registered, LM Studio up, Ollama down."
+    },
+    {
+      "timestamp": "2026-12-10T04:05:18.133Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "Belt v1 online: 8 tools registered, MCP server wired into .mcp.json + aether bridge mcp-servers.json, lifecycle tested (start/stop drive-app-builder), P0 manager.js hub-sync bug fixed, appbuilder README+module.json refreshed, aether junk quarantined."
+    },
+    {
+      "timestamp": "2026-12-10T11:40:28.507Z",
+      "project": "api",
+      "action": "remember",
+      "text": "memory-api.js smoke test: HTTP API online and verified."
+    },
+    {
+      "timestamp": "2026-12-10T11:45:38.132Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "dashboard smoke test"
+    },
+    {
+      "timestamp": "2026-12-10T12:56:13.570Z",
+      "project": "api",
+      "action": "remember",
+      "text": "belt<->P0 API integration test"
+    },
+    {
+      "timestamp": "2026-12-10T13:07:40.348Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "Belt v2: logs/call/llm/add/serve/test cmds, idea next+build (end-to-end proof: status-ticker built by drive-app-builder, 4 files in store/outputs), MCP now 20 tools, dashboard :4810, P0 API :4820 via belt call, foundry MCP mounted in aether bridge (6 servers/46 tools), services-toml sync IN SYNC, 11/11 tests."
+    },
+    {
+      "timestamp": "2026-12-10T15:02:06.774Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "APL git re-initialized: fresh history at umbrella root (4297b12 + docs commit), broken .git preserved as .git.broken-20261210, venvs verified untracked. Belt v2.1: watch/backup/start --all/stop --all added."
+    },
+    {
+      "timestamp": "2026-12-10T15:39:08.621Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "prompt-enhancer 418/418 green: fixed 2 real bugs (Windows shlex quote-wrapped argv in gemini_cli; reasoning-panel double-system-message rejected by strict chat templates like qwen3.8-9b-distill — now merged into leading system msg). APL commit bb4b68e. All 7 testable belt tools now green via belt test."
+    },
+    {
+      "timestamp": "2026-12-11T00:56:44.029Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "S28 server.ts split COMPLETE 2026-12-10 (drive-app-builder repo): 4,406 -> 298-line thin entry across steps 0-9, commits 2330cee..ced0f5e; clusters in src/server/, routes in src/server/routes/; harness 25 GREEN/1 SKIP/0 RED at every step; report-only leftovers recorded in .continuity/CONTRACTS.md (vestigial getActiveProvider block, S3-capture frozen anchors)"
+    },
+    {
+      "timestamp": "2026-12-11T03:03:21.333Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "belt autonomy upgrade 2026-12-10: belt route (wish->tool router, LLM+lexical), belt call --start/--save (auto-start + output capture), ensureUp exported (port-gated wait), llmChat now Ollama fallback + 3-model ladder (reasoning-model empty-answer guard), idea build honors linkedActions (REST-path actions execute; --async dispatch), serve dashboard allows rebuild from failed 'building'. MCP now 22 tools (+belt_route, +belt_ensure_up). Tests 12/12."
+    },
+    {
+      "timestamp": "2026-12-11T05:12:31.124Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "idea build now compile-verifies builder builds: lib.verifyBuilderBuild() exports via /api/export-app then runs /api/verify-build (npm install + npm run build) and polls to terminal state; idea reaches 'built' only on a passing verify (evidence in idea.build.verification); opt out with --no-verify / verify:false / MCP verify param. Also fixed latent restCall bug: object bodies were String()'d not JSON.stringify'd (would have broken linkedActions REST POSTs). Smoke-proven pass+fail paths against live builder 2026-12-10."
+    },
+    {
+      "timestamp": "2026-12-11T05:14:33.727Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "dashboard build progress: buildIdea now writes live idea.build.phase markers (generating -> verifying, with verify job phase in idea.build.verification via onProgress); serve.mjs Ideas table shows '⏳ generating code…/verifying (building)…' with amber pill and hides the build button while a marker is fresh (<45min; stale markers age out so a crashed build can't lock the button). Verified: inline dashboard script parses, /api/state carries the marker."
+    },
+    {
+      "timestamp": "2026-12-11T05:16:10.596Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "smoke: structured memory works"
+    },
+    {
+      "timestamp": "2026-12-11T05:16:26.672Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "gap batch shipped: (1) MCP belt_add write=true exposes safe manifest registration (collision-refusing --write); (2) structured memory — remember/memory take --tool/--kind, memoryTail(n,{tool}) filters pre-slice, buildIdea auto-logs 'build-outcome' entries tagged to the builder; (3) MCP idea_build verify param + serve /api/idea-build verify passthrough. Belt tests 12/12."
+    },
+    {
+      "timestamp": "2026-12-11T05:19:07.392Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "belt do 'wish' shipped (lib.doWish + CLI + MCP belt_do, 23 tools): routes then acts — app-builder wish creates an idea and dispatches the detached verified build; other picks return a ready belt-call hint. dispatchBuild() shared by idea build --async and belt do."
+    },
+    {
+      "timestamp": "2026-12-11T05:33:45.791Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "e2e belt-do run hit builder-side blocker: LOCAL_LLM_MODEL pin 'qwen3.8-flash-next@iq4_xs' is not loaded in LM Studio (model_pin_missing every boot), so the ladder falls to qwen3.8-9b-distill which fails the sovereign blueprint gate (422 invalid schema / 500 truncated JSON, 3 attempts on idea-mxijdagz). Operator call: load the pinned model or re-pin .env to a loaded capable model (qwen3.8-27b@q4_k_m, qwen3.8-35b-a3b-distill are loaded). Belt-side chain proven: route->idea->dispatch->markers->failure recorded+retryable."
+    },
+    {
+      "timestamp": "2026-12-11T19:03:59.424Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "serve.mjs dashboard gained a live wish box: POST /api/do {wish,dryRun?} -> doWish (drive-app-builder picks create an idea, others return a belt-call hint). Ideas panel input + 'wish it' button, Enter submits. Verified via dryRun smoke (routed drive-app-builder, no idea created on dryRun)."
+    },
+    {
+      "timestamp": "2026-12-11T19:07:44.505Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "Fan-out round complete (3 subagents, disjoint file ownership): (1) serve.mjs wish box + POST /api/do shipped; (2) test suite hardened to 18/18 (restCall JSON-body regression, verifyBuilderBuild guard, doWish manual path, memoryTail pre-slice); (3) builder pin root cause proven: LOCAL_LLM_MODEL 'qwen3.8-flash-next@iq4_xs' matches no catalog id -> ladder falls to qwen3.8-9b-distill which returns EMPTY content (reasoning burn) -> sovereign gate 422. Fix is operator-only: builder .env line 19 -> qwen3.8-27b@q4_k_m (primary, JIT-loads) or qwen2.5-coder-3b-instruct-abliterated (fallback, loaded+probe-verified). Report: store/outputs/builder-model-pin-report.md"
+    },
+    {
+      "timestamp": "2026-12-12T02:14:07.832Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "hardening pass 2026-12-11 shipped: 36 verified fixes across lib/belt/serve/mcp/scripts/docs from /code-review + 4-subagent audit loop (full changelog: store/outputs/hardening-2026-12-11.md). Tests 18/18 after each batch."
+    },
+    {
+      "timestamp": "2026-12-12T02:14:07.892Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "security fixes: saveOutput path-traversal guard (MCP output_save could write outside store/outputs), MCP server survives null stdin line, buildIdea progress log moved off JSON-RPC stdout via onLog callback."
+    },
+    {
+      "timestamp": "2026-12-12T02:14:07.952Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "durability fixes: writeJson tmp+rename atomic + readJson corrupt-store warning; startTool refuses double-spawn while tracked pid alive; addIdea ids collision-safe; idea import rejects id-less entries; call --save sanitizes Windows-invalid filename chars."
+    },
+    {
+      "timestamp": "2026-12-12T02:14:08.013Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "queued next: regression tests for hardening batch (stopTool ghost pid, restCall guards, services-toml --check contract, buildIdea guards, addIdea uniqueness, saveOutput traversal, MCP null-line)."
+    },
+    {
+      "timestamp": "2026-12-12T02:20:46.165Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "Hub is now a git repo: initialized main branch with 46 files (commit 312603b), .gitignore excludes runtime.json/logs/backups/tmp/session-lock; local identity set to QFiSouthaven noreply email. Push to GitHub not yet done - operator decides."
+    },
+    {
+      "timestamp": "2026-12-12T02:22:29.287Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "Pushed hub to private GitHub repo https://github.com/QFiSouthaven/Live4Ever (origin/main, commit 312603b)."
+    },
+    {
+      "timestamp": "2026-12-12T03:13:32.350Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "hardening round 2 (commit c0a49ba): res-error handlers (mid-body reset no longer kills MCP server), buildIdea throw paths retire markers, linkedActions heartbeat, setIdeaStatus crash-recovery clears marker, CLI build guard matches dashboard, import in-file dedupe, output copy guard, doctor filter only for belt-owned ports, MCP array/notification framing, +12 regression tests (30 green). Deferred: pid-reuse identity check, --flag=value parsing, L4E_*_DIR test seams."
+    },
+    {
+      "timestamp": "2026-12-12T03:16:35.356Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "hardening round 2 tail: p0-synthesize explicit argv, services-toml backup ts + docs, belt-add case-insensitive clash, memory-hub runnable + stale note removed, phantom 8770 port dropped, manifest doc-list fixes, E:-absent test skip. All 30 tests green, pushed."
+    },
+    {
+      "timestamp": "2026-12-12T03:58:32.712Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "hardening round 3: L4E_TOOLS_DIR/L4E_STORE_DIR seams, +4 tests (34 green x3 runs), suite soundness fixes from flakiness audit (child-process Date.now stub, isolated serve test, MCP helper hardening). Pushed."
+    },
+    {
+      "timestamp": "2026-12-12T04:06:06.397Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "hardening round 3 tail (adversarial review of round 2): p0-synthesize relative-target regression fixed (root cause: unresolved argv), remember() best-effort in buildIdea, CLI status enum, startTool loser pid, nul-trailing-space guard, guard message honesty. 34/34 green, pushed."
+    },
+    {
+      "timestamp": "2026-12-12T04:24:15.192Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "hardening round 4a: pid-identity guard (CIM cmdline probe) gates startTool double-spawn guard, stopTool taskkill, and ensureUp; stopTool now waits for taskkill and verifies the pid died (was fire-and-forget ok:true); dead-pid records auto-clear; POSIX stop no longer strands records on ESRCH; runtime() quarantines corrupt runtime.json before falling back and coerces missing .running; pidAlive treats EPERM as alive; stopAll blast radius shrunk by kill-guard. +2 tests (35 green)."
+    },
+    {
+      "timestamp": "2026-12-12T04:29:59.511Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "hardening round 4b: six idea-store tests converted to L4E_STORE_DIR isolated-store child processes (round-trip, ideaNext, buildIdea dry-run, setIdeaStatus marker, build-refuses guard, idea import) — real store untouched, fresh-clone runtime.json ENOENT trap gone. Round-3 re-audit fixes: backupHub follows the seams (was backing up hub defaults while commands used redirected dirs), startTool rival re-check identity-gated (recycled rival pid no longer reaps our healthy spawn), remember() catch now warns instead of silent, ambient L4E_*_DIR warns at import outside the test runner, rootOf comment honesty. 35/35 green."
+    },
+    {
+      "timestamp": "2026-12-12T04:43:40.081Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "hardening round 5a: --flag=value parsing in belt parseFlags (+ --save=name on belt call), pruneRuntime() auto-reaps dead-pid runtime records on statusAll (crash/reboot leftovers no longer accumulate). +2 tests (37 green)."
+    },
+    {
+      "timestamp": "2026-12-12T05:14:32.794Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "hardening round 5b: L4E_P0_MEMORY seam redirects the P0 mirror; all three memory tests converted to isolated-store child processes — real memory.jsonl and E:\\P0 never touched by tests anymore, and the mirror path is now actually tested (was never exercised). 37 green."
+    },
+    {
+      "timestamp": "2026-12-12T05:32:00.364Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "hardening round 5c (four-surface audit: serve/MCP/LLM/test-gaps): MCP — belt_ensure_up timeoutMs coercion (string made the poll loop hang forever), belt_logs path traversal closed via toolLogPath basename, required-arg + enum + boolean-string validation across handlers, buildIdea in-flight guard moved to lib (MCP path had none). serve — CSRF: POSTs now require Content-Type application/json (415; loopback did NOT stop cross-origin form POSTs), PORT validation (bad PORT was a sync crash), log-injection sanitize, /api/idea type coercion. lib — llmChat empty answer now fails the ladder instead of returning ok, builder response persisted trimmed (files→path+bytes; MBs were bloating ideas.json), memoryTail negative-n clamp, remember empty-text guard, belt do try/catch. Tests: ensureUp identity cases, probe fail-open via PATH-stripped child, backupHub seam test, runtime coercion variants, CSRF 415 + idea type coercion asserts; inStore now defaults L4E_P0_MEMORY (children never touch real E: — 5b leak fixed). 39 green. Scrubbed 3 audit test entries from E:\\P0 hub."
+    },
+    {
+      "timestamp": "2026-12-12T07:08:06.778Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "hardening round 6 (three-surface audit: belt-CLI/scripts/docs+test-gaps): belt.mjs — idea build rejects flags in id slot (idea build --async with no id re-dispatched itself detached forever, 148 gens/6s in audit repro); exit codes honest now (unknown cmd/sub -> 1, start/stop --all aggregate failures, open on dead port); remember/memory flag() accept --name=value; top-level catch-all replaces stack dumps. services-toml --check now flags hand-written content --write would silently drop (live file's LAN-override block was being eaten in sync-reported files); [models] doc-block preserved -> --write idempotent; locked-file refuses instead of skipping backup; pid-suffixed backup/tmp. p0-synthesize: fetch never throws + 30s timeout, JSON-guarded result, exit 1 on incomplete push. belt-add: decimal-only --port, port-collision warn. Docs: DASHBOARD CSRF examples+threat model, SERVICES-TOML new behaviors, prompt-enhancer LOCALAPPDATA, CLAUDE.md round 4-6 facts. +4 tests (43 green): MCP error-shape contract, MCP idea_build hits lib guard, lib in-flight guard direct, micro-guards. Commits 5d48512..73a3780."
+    },
+    {
+      "timestamp": "2026-12-12T09:46:31.941Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "iteration 7 complete: serve/MCP hardening (2cd4e9e) + lib/scripts round-8 (9c6307e) — writeJson EPERM rename retry, dropRuntimeRecord expectedPid, buildIdea id containment, ollamaChat empty-miss, services-toml header-comment + empty-foreign-table fixes, p0-synthesize 2xx; 58/58 tests green; note: lib auditor sent one probe POST /v1/chat/completions to LM Studio (bogus model, no load) before learning LM Studio answers any model name"
+    },
+    {
+      "timestamp": "2026-12-12T12:20:12.153Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "iteration 8 complete (202c9de/c4937bc/e315db9, 68 green): LLM model guard (Ollama auto-pull blocked), L4E_LMSTUDIO_BASE/OLLAMA_BASE seams, loadIdeas quarantine, MCP batch/null-id framing, tailLog tail-read, 64MB response cap, 3xx-not-ok, idea import sanitization, services-toml nospace-header+multiline parity, serve idea-build pre-check; docs drift closed; backlog left: llmChat ladder budget (~4min worst case), memory.jsonl growth/rotation, backupHub seam+prune, /api/do timeout wrap, body length caps"
+    },
+    {
+      "timestamp": "2026-12-12T13:42:04.528Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "iteration 9 closed (134792f, 72 green): ideas.json cross-process lock (verify-retry alone can't fix RMW loss — clobberer's verify passes); tailLog readSync-count + line-start peek; services-toml comment-aware triple-quote parity; MCP batch null-id + 16MB stdin cap; linkIdea/import linkedActions coercion; dryRun builder-free; belt test 10-min timeout; backupHub L4E_BACKUP_DIR seam; open->ensureUp; --save overwrite warn. Backlog: runtime.json lock (same RMW class), llmChat ladder budget, memory.jsonl rotation, /api/do timeout wrap, body caps, saveOutput wx, report same-day overwrite, wrapper pid mapping"
+    },
+    {
+      "timestamp": "2026-12-12T20:20:28.119Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "iteration-10 hardening landed (e0d7bff): ideas-lock ownership token (timed-out waiter can't cascade-delete a live holder's lock), garbage LLM payload guards + 90s ladder budget, loadTools/loadIdeas quarantine junk manifests+stores, serve requestTimeout+CSP+strict body types, belt open port-poll, import under lock, TOML quote-aware # strip, MCP 16MB cap on partial only. 81 tests green (+9). Backlog: async ideas lock, runtime.json lock, memory.jsonl rotation, /api/do timeout wrap, saveOutput wx, wrapper pid mapping"
+    },
+    {
+      "timestamp": "2026-12-12T22:27:50.009Z",
+      "project": "live4ever-belt",
+      "action": "remember",
+      "text": "docs/e2e/ reference set created 2026-12-12 (cli-reference, core-internals, mcp-integration, tool-reference, dashboard-and-data, runbook + index); audit drift fixed at source: manifest test counts now point at STATUS.md, round-robin port-resolution note added, DASHBOARD /api/start logPath, CLAUDE.md wording (verify-pass nuance, doctor exits 1 while tools run, belt json scope, call --start 90s / open ~2min, P0 mirror needs E:/P0/memory.json with activityLog)"
+    }
+  ]
+}

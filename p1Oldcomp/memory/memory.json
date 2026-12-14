@@ -1,0 +1,78 @@
+{
+  "id": "p1Oldcomp",
+  "name": "Project 1 - Oldcomp",
+  "status": "reference",
+  "created": "2026-09-04T00:00:00.000Z",
+  "updated": "2026-12-10T15:43:20.758Z",
+  "blueprint": {
+    "layers": [
+      "api",
+      "services",
+      "components",
+      "tests",
+      "synthesis"
+    ],
+    "conventions": {
+      "eachRouteMustExportRouter": true,
+      "eachServiceMustExportFunctionOrObject": true,
+      "noDirectDbInApi": true,
+      "eachModuleMustHaveExports": true
+    },
+    "rules": "src/synthesis/rules/architecture.json"
+  },
+  "issues": [
+    {
+      "id": 1,
+      "type": "missing_export",
+      "severity": "error",
+      "message": "auth.test.js has no exports",
+      "status": "open",
+      "foundAt": "2026-09-04T12:00:00.000Z"
+    },
+    {
+      "type": "missing_export",
+      "severity": "error",
+      "message": "src\\tests\\auth.test.js has no exports. It may be unreachable or incomplete.",
+      "id": 2,
+      "status": "open",
+      "foundAt": "2026-12-10T15:43:20.567Z"
+    }
+  ],
+  "agents": [
+    {
+      "agent": "Resolution Synthesis (Gen 3)",
+      "filesAnalyzed": 6,
+      "verdict": "MERGE_APPROVED_WITH_MODIFICATIONS",
+      "timestamp": "2026-09-04T12:00:00.000Z"
+    },
+    {
+      "agent": "p0-synthesize",
+      "action": "synthesis_run",
+      "verdict": "MERGE_APPROVED_WITH_MODIFICATIONS",
+      "issues": 1,
+      "id": 2,
+      "timestamp": "2026-12-10T15:43:20.560Z"
+    },
+    {
+      "agent": "p0-synthesize",
+      "action": "synthesis_run",
+      "verdict": "MERGE_APPROVED_WITH_MODIFICATIONS",
+      "issues": 1,
+      "id": 3,
+      "timestamp": "2026-12-10T15:43:20.758Z"
+    }
+  ],
+  "snapshots": [
+    {
+      "id": 1,
+      "timestamp": "2026-09-04T12:00:00.000Z",
+      "checksums": {}
+    }
+  ],
+  "checksums": {},
+  "dependencies": {
+    "graph": {},
+    "circularDeps": [],
+    "lastAnalysis": null
+  }
+}

@@ -1,0 +1,3 @@
+{"id": 1, "timestamp": "2026-09-04T12:00:00.000Z", "type": "agent_invoked", "agent": "Resolution Synthesis (Gen 3)", "verdict": "MERGE_APPROVED_WITH_MODIFICATIONS", "issuesFound": 1}
+{"id":2,"timestamp":"2026-12-10T15:43:20.560Z","agent":"p0-synthesize","action":"synthesis_run","verdict":"MERGE_APPROVED_WITH_MODIFICATIONS","issues":1}
+{"id":3,"timestamp":"2026-12-10T15:43:20.758Z","agent":"p0-synthesize","action":"synthesis_run","verdict":"MERGE_APPROVED_WITH_MODIFICATIONS","issues":1}
